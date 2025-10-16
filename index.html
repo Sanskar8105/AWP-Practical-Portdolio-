@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sanskar Kumbhare | Portfolio</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+  <link href="style.css" rel="stylesheet" />
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    section {
+      padding: 100px 0;
+    }
+    .navbar-brand {
+      font-weight: bold;
+    }
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      text-align: center;
+    }
+    .profile-img {
+      border-radius: 50%;
+      width: 120px;
+      height: 120px;
+      object-fit: cover;
+    }
+    .social-links a {
+      font-size: 1.5rem;
+      margin: 0 10px;
+      color: #333;
+      transition: 0.3s;
+    }
+    .social-links a:hover {
+      color: #007bff;
+    }
+    /* Fix for fixed navbar covering the top section */
+    main > section:first-child:not(#admin-portal) {
+        padding-top: 150px;
+    }
+    /* Admin Portal Specific Style */
+    #admin-portal {
+        min-height: 100vh;
+        padding-top: 150px;
+        display: none; /* Hidden by default, shown by JS/hash change */
+    }
+  </style>
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow">
+    <div class="container">
+      <a class="navbar-brand" href="#about">Sanskar Kumbhare</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-center">
+          <li class="nav-item"><a class="nav-link active" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#achievements">Achievements</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#hobbies">Hobbies</a></li>
+          <li class="nav-item"><a class="nav-link" href="#certificates">Certificates</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item"><a class="nav-link text-warning" href="javascript:void(0);" onclick="showAdminPortal()">Admin Portal 🔐</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="portfolio-content">
+      
+      <section id="about" class="hero bg-light">
+        <div class="container" data-aos="fade-up">
+          <img src="Sanskar.jpg" alt="Profile Picture" class="profile-img mb-3" />
+          <h1 class="fw-bold display-5">Hi, I'm <span class="text-primary">Sanskar Kumbhare</span></h1>
+          <p class="lead">Aspiring Software Engineer | B.Tech CSE Student</p>
+          <p class="mt-3">
+            I’m Sanskar Kumbhare, a B.Tech student in Computer Science and Engineering, passionate about software
+            development, AI, and web technologies. I enjoy solving real-world problems and creating impactful projects.
+          </p>
+          <div class="social-links mt-4">
+            <a href="https://www.linkedin.com/in/sanskar-kumbhare-0054512ab/" target="_blank"><i class="fab fa-linkedin"></i></a>
+            <a href="https://www.hackerrank.com" target="_blank"><i class="fab fa-hackerrank"></i></a>
+            <a href="https://github.com/Sanskar8105" target="_blank"><i class="fab fa-github"></i></a>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="bg-white">
+        <div class="container text-center" data-aos="fade-up">
+          <h2 class="mb-5">Skills</h2>
+          <div class="row g-4">
+            <div class="col-md-3"><div class="card shadow"><div class="card-body"><h5>Java</h5></div></div></div>
+            <div class="col-md-3"><div class="card shadow"><div class="card-body"><h5>Python</h5></div></div></div>
+            <div class="col-md-3"><div class="card shadow"><div class="card-body"><h5>HTML / CSS / JS</h5></div></div></div>
+            <div class="col-md-3"><div class="card shadow"><div class="card-body"><h5>MySQL</h5></div></div></div>
+            <div class="col-md-3"><div class="card shadow"><div class="card-body"><h5>C / C++</h5></div></div></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="education" class="bg-dark text-white">
+        <div class="container" data-aos="fade-up">
+          <h2 class="text-center text-warning mb-4">Education</h2>
+          <div class="table-responsive">
+            <table class="table table-dark table-striped text-center">
+              <thead>
+                <tr>
+                  <th>Qualification</th>
+                  <th>Institute</th>
+                  <th>Year</th>
+                  <th>Marks</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>B.Tech (CSE)</td><td>Pimpri Chinchwad University</td><td>2025</td><td>8 CGPA</td></tr>
+                <tr><td>12th Standard</td><td>Sanjeewan Vidyalaya Panchgani</td><td>2021</td><td>85%</td></tr>
+                <tr><td>10th Standard</td><td>Army Public School</td><td>2019</td><td>85%</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section id="achievements" class="bg-light">
+        <div class="container" data-aos="fade-up">
+          <h2 class="text-center mb-5">Achievements</h2>
+          <div class="row g-4">
+            <div class="col-md-4"><div class="card shadow h-100"><div class="card-body"><h5>⭐ Sports</h5><p>Played Nationals in Basketball from Team Delhi (Pelicans).</p></div></div></div>
+            <div class="col-md-4"><div class="card shadow h-100"><div class="card-body"><h5>💡 Internship</h5><p>Cyber Security with Agentic AI (Final Year Project).</p></div></div></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="bg-white">
+        <div class="container" data-aos="fade-up">
+          <h2 class="text-center mb-5">Projects</h2>
+          <div class="row g-4">
+            <div class="col-md-6">
+              <div class="card shadow-lg h-100">
+                <div class="card-body">
+                  <h4>WhisprGlass Mobile – AI Counseling Platform</h4>
+                  <p>AI-powered emotional insight & anonymous counseling platform with mobile integration.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="card shadow-lg h-100">
+                <div class="card-body">
+                  <h4>E-Commerce Website</h4>
+                  <p>Full stack responsive e-commerce site with cart, payment and complaint center.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="hobbies" class="bg-light">
+        <div class="container text-center" data-aos="fade-up">
+          <h2 class="mb-5">Hobbies</h2>
+          <div class="row g-4">
+            <div class="col-md-3"><div class="card shadow"><div class="card-body"><h5>Riding Bike</h5></div></div></div>
+            <div class="col-md-3"><div class="card shadow"><div class="card-body"><h5>Playing Guitar</h5></div></div></div>
+            <div class="col-md-3"><div class="card shadow"><div class="card-body"><h5>Basketball</h5></div></div></div>
+            <div class="col-md-3"><div class="card shadow"><div class="card-body"><h5>Badminton</h5></div></div></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="certificates" class="bg-white">
+        <div class="container" data-aos="fade-up">
+          <h2 class="text-center mb-5">Certificates</h2>
+          <div class="row g-4">
+            <div class="col-md-4">
+              <div class="card shadow-sm h-100">
+                <img src="Certificate 1.png" class="card-img-top" alt="Certificate 1" />
+                <div class="card-body text-center">
+                  <h5>Blockchain Basics</h5>
+                  <p>Completed an intensive course on Blockchain Basics.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card shadow-sm h-100">
+                <img src="Certificate 2.png" class="card-img-top" alt="Certificate 2" />
+                <div class="card-body text-center">
+                  <h5>Django Web Framework</h5>
+                  <p>Certified for completing a course in Django Web Framework.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card shadow-sm h-100">
+                <img src="Certificate 3.png" class="card-img-top" alt="Certificate 3" />
+                <div class="card-body text-center">
+                  <h5>Virtual Internship</h5>
+                  <p>Earned EduSkills certificate for AWS Cloud Academy.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="bg-light">
+        <div class="container" data-aos="fade-up">
+          <h2 class="text-center mb-4">Contact Me</h2>
+          <div class="row justify-content-center">
+            <div class="col-md-8">
+              <form id="contact-form" class="p-4 rounded shadow-lg bg-white">
+                <div class="alert alert-success d-none" id="contact-success-message">
+                    Message sent successfully!
+                </div>
+                <div class="form-floating mb-3">
+                  <input type="text" class="form-control" id="name" name="name" placeholder="Your Name" required />
+                  <label for="name">Your Name</label>
+                </div>
+                <div class="form-floating mb-3">
+                  <input type="email" class="form-control" id="email" name="_replyto" placeholder="Your Email" required />
+                  <label for="email">Your Email</label>
+                </div>
+                <div class="form-floating mb-3">
+                  <input type="text" class="form-control" id="subject" name="subject" placeholder="Subject" required />
+                  <label for="subject">Subject</label>
+                </div>
+                <div class="form-floating mb-3">
+                  <textarea class="form-control" id="message" name="message" placeholder="Message" style="height: 150px" required></textarea>
+                  <label for="message">Message</label>
+                </div>
+                <div class="text-center">
+                  <button type="submit" class="btn btn-primary btn-lg px-5">Send Message 🚀</button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+  </main>
+
+  <section id="admin-portal" class="bg-light">
+    <div class="container" data-aos="fade-up">
+        <h2 class="text-center mb-5 text-primary">Admin Portal - Feedback Messages 🔐</h2>
+        
+        <div id="messages-container" class="row g-4">
+            </div>
+
+        <div id="no-messages" class="alert alert-info text-center mt-4 d-none">
+            No feedback messages found.
+        </div>
+        
+        <div class="text-center mt-5">
+            <a href="#about" class="btn btn-secondary" onclick="hideAdminPortal()">← Back to Portfolio</a>
+            <button class="btn btn-danger" onclick="clearAllMessages()">Clear All Messages</button>
+        </div>
+    </div>
+  </section>
+
+  <footer class="text-center py-3 bg-dark text-light">
+    <p>© 2025 Sanskar Kumbhare. All rights reserved.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 1000, once: true });
+    
+    // =====================================================================
+    // CONFIGURATION
+    // =====================================================================
+    const ADMIN_PASSWORD = 'admin'; // <--- SET YOUR PASSWORD HERE
+
+    // =====================================================================
+    // ADMIN PORTAL & AUTH LOGIC
+    // =====================================================================
+
+    function showAdminPortal() {
+        const password = prompt("Enter Admin Password:");
+        
+        if (password === ADMIN_PASSWORD) {
+            // Correct password: show admin, hide main content
+            document.getElementById('admin-portal').style.display = 'block';
+            document.getElementById('portfolio-content').style.display = 'none';
+            loadMessages();
+            window.scrollTo(0, 0); // Scroll to top
+        } else if (password !== null) {
+            alert("Incorrect Password.");
+        }
+    }
+
+    function hideAdminPortal() {
+        // Hide admin, show main content
+        document.getElementById('admin-portal').style.display = 'none';
+        document.getElementById('portfolio-content').style.display = 'block';
+        window.location.hash = '#about'; // Navigate back to the top section
+    }
+
+    // =====================================================================
+    // MESSAGE STORAGE & DISPLAY LOGIC
+    // =====================================================================
+
+    function saveMessage(formData) {
+        const messages = JSON.parse(localStorage.getItem('contactMessages') || '[]');
+        const newMessage = { 
+            id: Date.now(), // Unique ID for deletion
+            timestamp: new Date().toLocaleString(),
+            ...formData 
+        };
+        messages.push(newMessage);
+        localStorage.setItem('contactMessages', JSON.stringify(messages));
+    }
+
+    function loadMessages() {
+        const messagesContainer = document.getElementById('messages-container');
+        const noMessagesAlert = document.getElementById('no-messages');
+        let messages = JSON.parse(localStorage.getItem('contactMessages') || '[]');
+        
+        // Reverse to show newest messages first
+        messages.reverse();
+        
+        messagesContainer.innerHTML = '';
+        
+        if (messages.length === 0) {
+            noMessagesAlert.classList.remove('d-none');
+            return;
+        }
+        
+        noMessagesAlert.classList.add('d-none');
+        
+        messages.forEach(msg => {
+            const messageCard = `
+                <div class="col-md-12">
+                    <div class="card shadow-sm h-100 border-primary">
+                        <div class="card-header bg-primary text-white d-flex justify-content-between align-items-center">
+                            <h5>${msg.subject}</h5>
+                            <button class="btn btn-sm btn-light" onclick="deleteMessage(${msg.id})">
+                                <i class="fas fa-trash"></i> Delete
+                            </button>
+                        </div>
+                        <div class="card-body">
+                            <p><strong>From:</strong> ${msg.name} (${msg.email})</p>
+                            <p class="card-text">${msg.message}</p>
+                        </div>
+                        <div class="card-footer text-muted">
+                            Received on: ${msg.timestamp}
+                        </div>
+                    </div>
+                </div>
+            `;
+            messagesContainer.insertAdjacentHTML('beforeend', messageCard);
+        });
+    }
+
+    function deleteMessage(id) {
+        if (!confirm('Are you sure you want to delete this message?')) return;
+
+        let messages = JSON.parse(localStorage.getItem('contactMessages') || '[]');
+        
+        // Filter out the message by ID
+        messages = messages.filter(msg => msg.id !== id);
+        
+        localStorage.setItem('contactMessages', JSON.stringify(messages));
+        loadMessages(); // Refresh the display
+    }
+
+    function clearAllMessages() {
+        if (!confirm('Are you absolutely sure you want to delete ALL messages? This cannot be undone.')) return;
+        
+        localStorage.removeItem('contactMessages');
+        loadMessages(); // Refresh the display
+    }
+
+    // =====================================================================
+    // EVENT LISTENERS
+    // =====================================================================
+    document.addEventListener('DOMContentLoaded', function() {
+        const contactForm = document.getElementById('contact-form');
+        const successMessage = document.getElementById('contact-success-message');
+        
+        // 1. Handle Contact Form Submission
+        contactForm.addEventListener('submit', function(event) {
+            event.preventDefault();
+
+            const formData = {
+                name: contactForm.name.value,
+                email: contactForm._replyto.value,
+                subject: contactForm.subject.value,
+                message: contactForm.message.value
+            };
+
+            saveMessage(formData);
+            
+            // Show success message
+            successMessage.classList.remove('d-none');
+            
+            // Clear the form
+            contactForm.reset();
+            
+            // Hide success message after 5 seconds
+            setTimeout(() => {
+                successMessage.classList.add('d-none');
+            }, 5000);
+            
+            // Optional: Send to Formspree silently in the background (requires fetch API)
+            // fetch(contactForm.action, { method: 'POST', body: new FormData(contactForm) });
+        });
+        
+        // 2. Handle hash changes for smooth scrolling on main content
+        const portfolioContent = document.getElementById('portfolio-content');
+        portfolioContent.addEventListener('click', function(e) {
+            const anchor = e.target.closest('a[href^="#"]');
+            if (anchor && anchor.href.includes(window.location.pathname)) {
+                // Ensure Admin portal is hidden if navigating within portfolio
+                document.getElementById('admin-portal').style.display = 'none';
+                portfolioContent.style.display = 'block';
+            }
+        });
+        
+        // 3. Initial check for Admin Portal hash (for deep linking/refresh)
+        if (window.location.hash === '#admin-portal') {
+             // Use a slight delay to ensure all DOM elements are rendered before prompt
+             setTimeout(showAdminPortal, 100);
+        }
+    });
+  </script>
+</body>
+</html>
